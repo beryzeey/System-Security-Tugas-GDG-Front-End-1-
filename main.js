@@ -1,6 +1,10 @@
 const input = require('prompt-sync')({ sigint: true })
 
-const cekUmur = (umur) => {
+const cekUang = (uang) => {
+  // logika cek uang
+}
+
+const cekUmur = (nama, umur) => {
   if (umur < 21) {
     console.log(`Maaf ${nama}, umur kamu kurang ${21 - umur} tahun`)
     return;
@@ -10,5 +14,5 @@ const cekUmur = (umur) => {
 }
 
 let nama = input("Tuliskan nama anda: ")
-let umur = input("Tuliskan umur anda: ")
+let umur = Number(input("Tuliskan umur anda: "))
 cekUmur(umur)
